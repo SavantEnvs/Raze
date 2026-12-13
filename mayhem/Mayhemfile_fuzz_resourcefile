@@ -1,0 +1,11 @@
+project: savantenvs/Raze
+target: fuzz_resourcefile
+
+cmds:
+  - cmd: /mayhem/fuzz_resourcefile
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_resourcefile/testsuite

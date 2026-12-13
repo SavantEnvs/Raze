@@ -1,0 +1,289 @@
+default,Identifier,Remarks,Filter,eng enc ena enz eni ens enj enb enl ent enw,by,cs,da,de,el,eo,es,esm esn esg esc esa esd esv eso esr ess esf esl esy esz esb ese esh esi esu,fi,fr,hr,hu,it,ja jp,ko,nl,no nb,pl,pt,ptg,ro,ru,sr,sv,tr,uk,bg,ba
+,,Miscellaneous,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Press Y or N.,PRESSYN,,,,Націсніце Y або N.,Stiskni Y nebo N.,Tryk på Y eller N.,Drücke Y oder N.,"Πάτα Y ή N
+",Premu Y aŭ N.,Presiona Y o N.,,Paina Y tai N.,Appuyez sur Y ou N.,Pritisni Y ili N.,Nyomj Y-t vagy N-t.,Premi Y oppure N.,YかNで答えろ,Y키 또는 N키를 누르시오.,Druk op Y of N.,Trykk på Y eller N.,Wciśnij Y lub N.,Aperte Y ou N.,Carrega Y ou N.,Apasă Y sau N.,Нажмите Y или N.,Притисните Y или N.,Tryck på Y eller N.,Y veya N tuşuna basın.,Натисніть Y або N.,Натисни Y или N.,Pritisnite Y ili N.
+Yes,TXT_YES,,,,Так,Ano,Ja,Ja,Ναι,Jes,Sí,,Kyllä,Oui,Da,Igen,Si,はい,네,Ja,Ja,Tak,Sim,,Da,Да,Да,Ja,Evet,Так,Да,Da
+No,TXT_NO,,,,Не,Ne,Nej,Nein,Όχι,Ne,,,Ei,Non,Ne,Nem,,いいえ,아니요,Nee,Nei,Nie,Não,,Nu,Нет,Не,Nej,Hayır,Ні,Не,Ne
+"You can't save if you aren't playing!
+
+Press a key.",SAVEDEAD,,,,"Вы не можаце захаваць гульню, не пачаўшы яе!
+
+Націсніце любую клавішу.","Mimo hru nelze ukládat!
+
+Stiskni libovolnou klávesu.","Du kan ikke gemme, hvis du ikke spiller!
+
+Tryk på en tast.","Du kannst nicht speichern, wenn du nicht spielst.
+
+Drücke eine Taste","Δεν μπορείς να αποθηκέυσης αμα δεν παίζεις !
+
+Πάτα ενα κουμπί.","Vi ne povas konservi kiam vi ne estas ludanta!
+
+Premu ajnan klavon.","¡No puedes guardar si no estás jugando!
+
+Presiona una tecla.",,"Et voi tallentaa, jos et ole pelissä!
+
+Paina jotain näppäintä.","Vous ne pouvez pas sauvegarder si vous ne jouez pas!
+
+Appuyez sur une touche.","Ne možeš spremiti ako ne igraš!
+
+Pritisni tipku.","Nem tudsz menteni játékon kívül!
+
+Nyomj meg egy gombot.","Non puoi salvare se non stai giocando!
+
+Premi un tasto.","プレイ中でないとセーブできない!
+
+何かキーを押せ","게임을 플레이 중이지 않을 때는 게임을 저장할 수 없습니다!
+
+키를 누르시오.","Je kunt niet opslaan als je niet speelt!
+
+Druk op een toets.","Du kan ikke lagre hvis du ikke spiller! 
+
+Trykk på en tast.","Nie możesz zapisać, jeśli nie grasz!
+
+Wciśnij dowolny klawisz.","Você não pode salvar se não estiver jogando!
+
+Aperte uma tecla.","Você não pode salvar se não estiver a jogar!
+
+Carrega numa tecla qualquer.","Nu poți salva jocul dacă nu te joci!
+
+Apasă o tastă.","Невозможно сохранить игру, не начав её!
+
+Нажмите любую клавишу.","Не можете сачувати игру ако не играте!
+
+Притисните тастер.",Du kan inte spara om du inte spelar! Tryck på en tangent.,"Eğer oynamıyorsanız kaydedemezsiniz!
+
+Bir tuşa bas.","Ви не можете зберегти гру, не почавши її!
+
+Натисніть будь яку клавішу.","Не може да запазите играта, ако не играете! 
+
+Натиснете клавиш.","Ne možete igru spasiti ako ne igrate!
+
+Pritisnite bilo koju tipku."
+Do you really want to do this?,SAFEMESSAGE,,,,Вы ўпэўнены?,Vážně to chceš udělat?,Vil du virkelig gøre dette?,Möchtest du das wirklich tun?,Θέλετε πραγματικά να το κάνετε αυτό;,Ĉu vi vere volas fari tion?,¿Realmente quieres hacer eso?,,Haluatko varmasti tehdä tämän?,Voulez-vous vraiment faire ça?,Želiš li ovo stvarno učiniti?,Biztos ezt akarod tenni?,Sei sicuro di volerlo fare?,本当に実行するのか?,정말로 정하시겠습니까?,Wil je dit echt doen?,Vil du virkelig gjøre dette?,Naprawdę chcesz to zrobić?,Deseja mesmo fazer isso?,Desejas mesmo fazer isso?,Ești sigur că vrei să faci asta?,Вы уверены?,Да ли заиста желите то да урадите?,Vill du verkligen göra det här?,Bunu gerçekten yapmak istiyor musun?,Ви дійсно хочете цього?,Наистина ли искаш да направиш това?,Želite li ovo stvarno obaviti?
+Not set,NOTSET,,,,Не ўстаноўлена ,Není nastavené,Ikke indstillet,Nicht gesetzt,Δεν έχει οριστεί,Ne agordita,No asignado,,Ei asetettu,Pas paramétré,Nije postavljeno,Nincs beállítva,Non assegnato,セットされてない,정하지 않음,Niet ingesteld,Ikke innstilt,Nie ustawiono,Não definido,,Nesetat,Не задан,Није намештено,Inte inställd,Ayarlanmamış,Не встановлено,Не е зададено,Nije postavljeno
+"Quicksave over your game named
+
+'%s'?
+
+Press Y or N.",QSPROMPT,,,,"Перазапісаць хуткае захаванне 
+
+'%s'?
+
+Націсніце Y або N.","Rychle uložit přes hru s názvem
+
+'%s'?
+
+Stiskni Y nebo N.","Quicksave over dit spil navngivet
+
+'%s'?
+
+Tryk på Y eller N.","Überschreibe %s mit einem Schnellspeicherspielstand?
+
+Drücke Y oder N.","Γρήγορη αποθήκευση πάνω από το παιχνίδι σας με το όνομα '%s';
+
+Πατήστε Y ή N.","Ĉu rapidkonservi anstataŭigante vian ludadon nomitan
+
+'%s'?
+
+Premu Y aŭ N.","¿Deseas guardar sobre tu partida llamada
+
+'%s'?
+
+Presiona Y o N.",,"Haluatko tallentaa pelin %s päälle?
+
+Paina Y tai N.","Sauvegarde rapide sur le fichier 
+
+'%s'?
+
+Appuyez sur Y ou N.","Brzo spremiti preko tvoje igre pod nazivom
+
+'%s'?
+
+Pritisni Y ili N.","Felülírod az alábbi mentésedet:
+
+'%s'?
+
+Nyomj Y-t vagy N-t.","Sovrascrivere il salvataggio
+
+'%s'?
+
+Premi Y oppure N.","この名前で上書きするのか?
+
+'%s'
+
+Y か N で答えろ","빠른 저장을 하시겠습니까?
+
+'%s'
+
+Y키 또는 N키를 누르시오.","Snel opslaan over je spel genaamd
+
+'%s'?
+
+Druk op Y of N.","Overskrive '%s' med en hurtiglagring?
+
+Trykk på Y eller N.","Szybko nadpisać grę
+
+„%s”?
+
+Wciśnij Y lub N.","Salvar rapidamente sobre o jogo chamado
+
+'%s'?
+
+Aperte Y ou N.","Gravar sobre o seu jogo chamado
+
+'%s'?
+
+Carrega Y ou N.","Salvare rapidă peste salvarea 
+
+'%s' ?
+
+Apasă Y sau N.","Перезаписать быстрое сохранение
+
+«%s»?
+
+Нажмите Y или N.","Желите брзо чување за игру под именом
+
+„%s“?
+
+Притисните Y или N.","Snabbspara över ditt spel som heter %s?
+Tryck på Y eller N.","%s'
+
+adlı oyununuzun üzerine hızlı kaydetme?
+
+Y veya N tuşuna basın.","Перезаписати швидке збереження
+
+""%s""?
+
+Натисніть Y або N.","Презапиши върху игра с име
+
+'%s'?
+
+Натисни Y или N.","Brzo spasite igru preko vaše igre pod imenom
+
+'%s'?
+
+Pritisnite Y ili N."
+"Do you want to quickload the game named
+
+'%s'?
+
+Press Y or N.",QLPROMPT,,,,"Загрузіць хуткае захаванне 
+
+'%s'?
+
+Націсніце Y або N.","Rychle načíst hru s názvem
+
+'%s'?
+
+Stiskni Y nebo N.","Ønsker du at quickloade spillet ved navn
+
+'%s'?
+
+Tryk på Y eller N.","Möchtest du den Spielstand %s schnellladen?
+
+Drücke Y oder N.","Θέλετε να κάνετε γρήγορη φόρτωση του παιχνιδιού με το όνομα '%s';
+
+Πατήστε Y ή N.","Ĉu vi volas rapidŝargi la ludadon nomitan
+
+'%s'?
+
+Premu Y aŭ N.","¿Deseas cargar la partida llamada
+
+'%s'?
+
+Presiona Y o N.",,"Haluatko pikaladata pelin %s?
+
+Paina Y tai N.","Voulez-vous charger la sauvegarde
+
+'%s'?
+
+Appuyez sur Y ou N.","Želiš li brzo učitati igru pod nazivom
+
+'%s'?
+
+Pritisni Y ili N.","Betöltöd az alábbi mentésedet:
+
+'%s'?
+
+Nyomj Y-t vagy N-t.","Vuoi fare un quickload della partita
+
+'%s'?
+
+Premi Y oppure N.","この名前のデータをロードするのか?
+
+'%s'
+
+Y か N で答えろ","빠른 불러오기를 하시겠습니까?
+
+'%s'
+
+Y키 또는 N키를 누르시오.","Wil je het spel snel laden met de naam
+
+'%s'?
+
+Druk op Y of N.","Vil du hurtiglaste spillet med navnet '%s'?
+
+Trykk på Y eller N.","Czy chcesz wczytać szybki zapis
+
+„%s”?
+
+Wciśnij Y lub N.","Carregar rapidamente o jogo chamado
+
+'%s'?
+
+Aperte Y ou N.","Deseja carregar o jogo chamado
+
+'%s'?
+
+Carrega Y ou N.","Vrei să încarci rapid salvarea 
+
+'%s' ?
+
+Apasă Y sau N.","Загрузить быстрое сохранение
+
+«%s»?
+
+Нажмите Y или N.","Желите брзо учитавање за игру под именом
+
+„%s“?
+
+Притисните Y или N.","Vill du snabbladda spelet som heter ""%s""?
+Tryck på Y eller N.","%s'
+
+adlı oyunu hızlı yüklemek istiyor musunuz?
+
+Y veya N tuşuna basın.","Завантажити швидке збереження
+
+""%s""?
+
+Натисніть Y або N.","Искате ли да заредите бързо играта с име 
+
+'%s'?
+
+Натисни Y или N.","Želite li brzo učitati igru pod nazivom
+
+'%s'?
+
+Pritisnite Y ili N."
+%s cheats,TXT_X_CHEATS,This is a gender sensitive message where %s represents the player,,,%s выкарыстоўвае чыт-коды,%s podvádí,%s snyder,%s schummelt,@[art_gr] %s απατάει,%s trompas,%s hace trampas,%s hace trampa,%s huijaa,%s triche.,%s vara,%s csal,%s imbroglia,%s はチート使用,%s 이(가) 치트를 사용 함,%s bedriegt,%s jukser,%s oszukuje,%s está trapaceando,%s está a fazer batota,%s trișează,%s использует чит-коды,%s вара,%s fuskar,%s hileleri,%s чітерить,%s измамен код,%s vara
+Messages: OFF,MSGOFF,,,,Паведамленні ВЫКЛЮЧАНЫ,Oznámení ZAP.,Meddelelser: FRA,Meldungen AUS,Μηνύματα ΚΛΕΙΣΤΑ,Mesaĝoj: MALŜALTITA,Mensajes DESACTIVADOS,,Viestit POIS PÄÄLTÄ,Messages désactivés.,Poruke: ISKLJ.,Üzenetek: KI,Messaggi DISATTIVATI,メッセージ: オフ,메시지 끔,Berichten UIT,Meldinger: AV,Wiadomości WYŁĄCZONE,Mensagens DESATIVADAS,,Mesaje OPRITE,Сообщения ОТКЛЮЧЕНЫ,Поруке ИСКЉУЧЕНЕ,Meddelanden: Av,Mesajlar: KAPALI,Повідомлення: ВИМКНЕНІ,Съобщения: Изкл,Poruke: ISKLJ.
+Messages: ON,MSGON,,,,Паведамленні ЎКЛЮЧАНЫ,Oznámení VYP.,Meddelelser: TIL,Meldungen AN,Μηνύματα ΑΝΟΙΧΤΑ,Mesaĝoj: ŜALTITA,Mensajes ACTIVADOS,,Viestit PÄÄLLÄ,Messages activés.,Poruke: UKLJ.,Üzenetek: BE,Messaggi ATTIVATI,メッセージ: オン,메시지 켬,Berichten AAN,Meldinger: PÅ,Wiadomości WŁĄCZONE,Mensagens ATIVADAS,,Mesaje PORNITE,Сообщения ВКЛЮЧЕНЫ,Поруке УКЉУЧЕНЕ,Meddelanden: På,Mesajlar: AÇIK,Повідомлення: УВІМКНЕНІ,Съобщения: Вкл,Poruke: UKLJ.
+Say:,TXT_SAY,,,,Чат:,Říct:,Sig:,Sage:,Πές:,Diri:,,,Sano:,Parler:,Reci:,Üzenet:,Parla:,発言:,,Zeg:,Si:,Mów:,Dizer:,Diz:,Vorbește:,Чат:,Пиши:,Säg:,Söyle:,Чат:,Пиши:,Recite:
+Press any key or click anywhere in the window to quit.,TXT_QUITENDOOM,,,,"Націсніце любую клавішу або націсніце па акну, каб выйсці.","Pro ukončení stiskni libovolnou klávesu, nebo klikni kdekoliv v okně.",Tryk på en vilkårlig tast eller klik et vilkårligt sted i vinduet for at afslutte.,Drücke eine Taste oder klicke mit der Maus ins Fenster zum Beenden.,Πάτα οποιοδήποτε πλήκτρο ή πάτα οπουδήποτε για να κάνεις έξοδο,Premu ajnan klavon aŭ alklaku ie ajn en la fenestro por forlasi.,Presiona una tecla o haz clic en cualquier lugar de la ventana para salir.,,Paina mitä tahansa näppäintä tai napsauta minne tahansa ikkunaa lopettaaksesi.,Appuyez sur une touche ou cliquez pour quitter.,Pritisni bilo koju tipku ili klikni bilo gdje na prozoru da izađeš.,Nyomjon egy gombot vagy kattintson valahova a kilépéshez.,Premi un qualunque tasto o fai un click ovunque nella finestra per uscire.,何かのキーを押すか、ウィンドウのどこかをクリックすると終了する。,아무 키를 누르거나 아무 곳이나 클릭하면 종료됩니다.,Druk op een willekeurige toets of klik ergens in het venster om te stoppen.,Trykk på en hvilken som helst tast eller klikk hvor som helst i vinduet for å avslutte.,Wciśnij dowolny klawisz lub kliknij myszką by wyjść.,Aperte uma tecla ou clique em qualquer lugar na janela para sair.,Carrega numa tecla ou clique em qualquer lugar na janela para sair.,Apasă orice tastă sau apasă click oriunde în fereastră pentru a ieși.,"Нажмите любую клавишу или нажмите по окну, чтобы выйти.",Притисните било који тастер или кликните било где на екрану да одустанете.,Tryck på någon tangent eller klicka någonstans i fönstret för att avsluta.,Çıkmak için herhangi bir tuşa basın veya pencerede herhangi bir yere tıklayın.,"Натисніть будь яку клавішу чи натисніть по вікну, щоб вийти.","Натиснете който и да е клавиш или щракнете където и да е в прозореца, за да излезете.",Pritisnite bilo koju tipku ili kliknite bilo gdje na prozoru da izađete.
+,,Savegame,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+<New Save Game>,NEWSAVE,,,,<Новае захаванне>,<Nová uložená hra>,<Nyt gemmer spil>,<Neuer Spielstand>,<Νέο παιχνίδι αποθήκευσης>,<Nova konservota ludado>,<Nueva partida guardada>,,<Uusi tallennettu peli>,<Nouveau Fichier de Sauvegarde>,<Nova spremljena igra>,<Új mentés>,<Nuovo Salvataggio>,<新規セーブ>,<새로운 게임 저장>,<Nieuw sparen spel>,<Nytt lagret spill>,<Nowy zapis gry>,<Novo jogo salvo>,<Novo jogo gravado>,<Salvare Nouă>,<Новое сохранение>,<Нова сачувана игра>,<Nytt sparat spel>,<Yeni Oyun Kaydet>,<Нове збереження>,<Нов запис на играта>,<Nova spašena igra>
+Game saved.,GGSAVED,,,,Гульня захавана,Hra uložena.,Spillet er gemt.,Spielstand gespeichert.,Παχνίδι αποθηκέυτηκε.,Ludado konservita.,Partida guardada.,,Peli tallennettu.,Partie sauvegardée.,Igra je spremljena.,Játék mentve.,Partita salvata.,セーブ完了。,게임이 저장됨.,Spel opgeslagen.,Spillet er lagret.,Gra zapisana.,Jogo salvo.,Jogo gravado.,Joc salvat.,Игра сохранена.,Игра сачувана.,Spelet är sparat.,Oyun kaydedildi.,Гру збережено.,Играта е записана,Igra je spašena.
+Time,SAVECOMMENT_TIME,,,,Час,Čas,Tid,Zeit,Χρόνος,Tempo,Tiempo,,Aika,Temps,Vrijeme,Idő,Tempo,"時間
+",시간,Tijd,Tid,Czas,Tempo,,Timp,Время,Време,Tid,Zaman,Час,Време,Vrijeme
+Load Game,MNU_LOADGAME,,,,Загрузіць гульню ,Načíst hru,Indlæs spil,Spiel laden,Φώρτωσε παιχνίδι,Ŝargi ludadon,Cargar partida,,Lataa peli,Chargement,Učitaj igru,Játék betöltése,Carica partita,ロード,게임 불러오기,Laden spel,Last inn spill,Wczytaj Grę,Carregar jogo,,Încărcare Joc,Загрузка,Учитај игру,Ladda spelet,Oyun Yükle,Завантажити,Зареди игра,Učitajte igru
+Save Game,MNU_SAVEGAME,,,,Захаваць гульню ,Uložit hru,Gem spil,Spiel sichern,Αποθήκευσε παιχνίδι,Konservi ludadon,Guardar partida,,Tallenna peli,Sauvegarde,Spremi igru,Játék mentése,Salva partita,セーブ,게임 저장하기,Opslaan spel,Lagre spill,Zapisz Grę,Salvar jogo,Gravar,Salvare Joc,Сохранение,Сачувај игру,Spara spelet,Oyunu Kaydet,Зберегти,Запази игра,Spasite igru
+No Picture,MNU_NOPICTURE,,,,Няма выявы,Bez obrázku,Intet billede,Kein Bild,Καμία εικόνα,Neniu bildo,Sin imagen,,Ei kuvaa,Pas d'image,Nema slike,Nincs kép,Nessuna immagine,画像無し,사진 없음,Geen beeld,Ingen bilde,Brak obrazka,Sem imagem,,Lipsă Imagine,"Нет
+изображения",Нема слике,Ingen bild,Resim yok,Немає зображення,Без изображение,Nema slike
+Different Version,MNU_DIFFVERSION,,,,Іншая версія ,Jiná verze,Anderledes version,Falsche Version,Διαφορετική έκδοση,Malsama versio,Versión diferente,,Eri versio,Version Différente,Druga verzija,Eltérő verzió,Versione differente,"別バージョンの
+データ",다른 버젼,Anders Versie,Annen versjon,Inna Wersja,Versão diferente,,Versiune Diferită,Другая версия,Другачија верзија,Annan version,Farklı Versiyon,Інша версія,Различна версия,Drugačija verzija
+No files,MNU_NOFILES,,,,Няма файлаў ,Žádné soubory,Ingen filer,Keine Dateien,Καθ΄λου αρχεία ,Neniu dosiero,Sin archivos,,Ei tiedostoja,Pas de fichiers,Nema datoteka,Nincsenek fájlok,Nessun file,ファイル無し,파일 없음,Geen bestanden,Ingen filer,Brak plików,Vazio,,Niciun fișier,Нет файлов,Нема фајлова,Inga filer,Dosya yok,Немає файлів,Няма файлове,Nema datoteka
+"Do you really want to delete the savegame?
+",MNU_DELETESG,,,,Вы сапраўды хочаце выдаліць захаванне?,Opravdu smazat tuto uloženou hru?,Ønsker du virkelig at slette det gemte spil?,Willst du diesen Spielstand wirklich löschen?,Θέλεις όντος να διαγράξεις το αποθηκευμένο παιχνίδι;,Ĉu vi vere volas forigi la konservitan ludadon?,"¿Realmente deseas borrar la partida?
+",,Haluatko varmasti poistaa tallennetun pelin ,"Voulez vous vraiment effacer cette sauvegarde?
+",Želiš li stvarno obrisati ovu spremljenu igru?,Biztosan törlöd a mentést?,Vuoi veramente cancellare il salvataggio?,本当にこのセーブを消すのか?,저장된 게임을 정말로 삭제하시겠습니까?,Wil je echt de opgeslagen spel verwijderen?,Vil du virkelig slette lagringsspillet?,Czy naprawdę chcesz usunąć zapis gry?,Deseja mesmo excluir o jogo salvo?,Deseja mesmo apagar o jogo,Vrei să ștergi salvarea?,Вы действительно хотите удалить сохранение?,Да ли стварно желите да избришете сачувану игру,Vill du verkligen radera sparfilen?,"Gerçekten kayıt oyununu silmek istiyor musunuz?
+",Ви дійсно хочете видалити це збереження?,Найстина ли искаш да изтриеш запазената игра,Želite li stvarno izbrisati ovu spašenu igru?
